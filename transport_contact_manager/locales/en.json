@@ -1,0 +1,18 @@
+{
+  "app_title": "Transport Contact Manager",
+  "login_button": "Login",
+  "register_button": "Register",
+  "username_label": "Username",
+  "password_label": "Password",
+  "language_label": "Language",
+  "contacts_label": "Contacts",
+  "add_button": "Add",
+  "edit_button": "Edit",
+  "delete_button": "Delete",
+  "tonnage_placeholder": "Tonnage",
+  "location_placeholder": "Location",
+  "search_button": "Search",
+  "import_button": "Import",
+  "export_button": "Export",
+  "paste_list_button": "Paste List"
+}

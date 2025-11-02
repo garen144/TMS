@@ -1,0 +1,18 @@
+{
+  "app_title": "Gestionnaire de Contacts de Transport",
+  "login_button": "Connexion",
+  "register_button": "S'inscrire",
+  "username_label": "Nom d'utilisateur",
+  "password_label": "Mot de passe",
+  "language_label": "Langue",
+  "contacts_label": "Contacts",
+  "add_button": "Ajouter",
+  "edit_button": "Modifier",
+  "delete_button": "Supprimer",
+  "tonnage_placeholder": "Tonnage",
+  "location_placeholder": "Emplacement",
+  "search_button": "Rechercher",
+  "import_button": "Importer",
+  "export_button": "Exporter",
+  "paste_list_button": "Coller la liste"
+}
